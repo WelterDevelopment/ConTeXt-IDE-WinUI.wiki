@@ -13,3 +13,7 @@
 * App Lifecycle
   * App closing event that askes the user to save changes
   * Open files and folders from the Windows Explorer
+
+# 2.0 ~Q1 2022
+* Migration to .NET MAUI
+* Support for MacOS and Linux
